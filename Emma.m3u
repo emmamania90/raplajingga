@@ -76,7 +76,6 @@
 
 
 
-
 #EXTM3U
 #EXTM3U url-tvg="https://github.com/v-epg/as-epg/raw/main/astro_epg.xml,https://onm.rocket-ott.shop/test/manatv_guide.xml,https://github.com/AqFad2811/epg/raw/main/sooka.xml,https://github.com/AqFad2811/epg/raw/main/unifitv.xml,https://github.com/AqFad2811/epg/raw/main/unifitv.xml,https://raw.githubusercontent.com/AqFad2811/epg/refs/heads/main/indonesia.xml,https://raw.githubusercontent.com/AqFad2811/epg/refs/heads/main/singapore.xml,https://walpak1.github.io/epg/my.xml,https://walpak1.github.io/epg/starhub.xml,https://walpak1.github.io/epg/visionplus.xml,https://iptv36.vercel.app/epg.xml.gz" refresh="1440" vod_library="https://raw.githubusercontent.com/emmamania90/raplajingga/refs/heads/main/HBO_MAX.m3u,https://raw.githubusercontent.com/emmamania90/raplajingga/refs/heads/main/VOD_Astro.m3u,https://raw.githubusercontent.com/emmamania90/raplajingga/refs/heads/main/VOD_Collection.m3u,https://raw.githubusercontent.com/emmamania90/raplajingga/refs/heads/main/VOD_Asean.m3u,https://raw.githubusercontent.com/emmamania90/raplajingga/refs/heads/main/VOD_English.m3u,https://raw.githubusercontent.com/emmamania90/raplajingga/refs/heads/main/VOD_Indian.m3u,https://raw.githubusercontent.com/emmamania90/raplajingga/refs/heads/main/VOD_Kids.m3u,https://raw.githubusercontent.com/emmamania90/raplajingga/refs/heads/main/VOD_Drama.m3u,https://raw.githubusercontent.com/emmamania90/raplajingga/refs/heads/main/VOD_Others.m3u,https://mantop.worst.workers.dev/index.html,https://drive.usercontent.google.com/u/0/uc?id=117xPiO8VauMhb8tPK6mPpKUcemcIDpbP&export=download" billed-msg="BELI DI SHOPEE ANDigitalStore"
 
@@ -191,9 +190,10 @@ http://tv.cloudcdn.me/live.ts?channelId=132150&uid=10223&deviceMac=00:1A:79:07:0
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=784c6037e5888e84106e41059fe2b110:8e4200bf5c4d523ff00bfd173d021602
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-https://0c9704d594f84b209c42ee0ae4015752.mediatailor.ap-southeast-1.amazonaws.com/v1/dash/ceb8322ae2e84c32cb0fce196fdc60100025ab50/MT-CH6-dash/vsg/41fk8HxIrAN-ATlX9p6TEpjcAlIIo_proK2S_G0-Vi0cA=mI5S/dash-wv/jitp-dashisowm/608/default_primary.mpd
+https://linears2-playback.astro.com.my/vsg/41fk8HxIrAN-ATlX9p6TEpjfohDjGJttNGOF8puKR4CKY=8hhO/dash-wv/jitp-dashisowm/608/default_primary.mpd
 https://mvts.live/zes-rania
 https://linearjitp-playback.astro.com.my/dash-wv/linear/608/default_primary.mpd
+
 
 #EXTINF:-1 tvg-id="astro401" group-title="MALAYSIA" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroRania_2024.png",112 Astro Rania Feed 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
@@ -203,13 +203,12 @@ http://caonima.898757.xyz/l/oi0hDfG1h3wi4ceA2VVgo64vpu66fYXOVoMx5Hd4T24FhB2WIGKL
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://tv.cloudcdn.me/live.ts?channelId=132151&uid=10223&deviceMac=00:1A:79:07:07:43
 
-
 #EXTINF:-1 tvg-id="astro400" group-title="MALAYSIA" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroAura_2024.png",113 Astro Aura
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=869c3237d2fae78301a91dbb5a924d10:f5c2312185f9f0c4894b73ce17419d8c
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-https://464672d5a59d4c4298eb0a9e7ce0e3d9.mediatailor.ap-southeast-1.amazonaws.com/v1/dash/ceb8322ae2e84c32cb0fce196fdc60100025ab50/MT-CH7-dash/vsg/41faMTv9qENt5BK7913ryyB8naycVXDg43mgiityIXRgs=bg7Q/dash-wv/jitp-dashisowm/609/default_primary.mpd
+https://linears2-playback.astro.com.my/vsg/41faMTv9qENt5BK7913ryyB_VYoa-hz-g_Uzk54bHgnzg=lpjI/dash-wv/jitp-dashisowm/609/default_primary.mpd
 https://mvts.live/zes-aura
 https://linearjitp-playback.astro.com.my/dash-wv/linear/609/default_primary.mpd
 
