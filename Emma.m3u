@@ -1706,38 +1706,53 @@ https://ptv2026.com/myunifi.mpd?username=vip_3klp0es8&password=wg3piwEs&channel=
 
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/emmamania90/SPORTS-LOGO/refs/heads/main/Astro%20Arena.png" group-title="SPORTS BACKUP",ASTRO ARENA
-#KODIPROP:inputstream.adaptive.license_type=clearkey 
-#KODIPROP:inputstream.adaptive.license_key={ "keys":[ { "kty":"oct", "k":"Z3aYWTizMhZLl7gf5WajSg", "kid":"79pkfa1yNWO2Jb6MBe5hEA" } ], "type":"temporary" }
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 11; Philips Google TV TA7 Build/RTM5.220609.199; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/138.0.7204.179 Mobile Safari/537.36
-https://linearjitp-playback.astro.com.my/dash-wv/linear/2604/default_ott.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/emmamania90/SPORTS-LOGO/refs/heads/main/Astro%20Badminton%201.png" group-title="SPORTS BACKUP",ASTRO BADMINTON
-#KODIPROP:inputstream.adaptive.license_type=clearkey 
-#KODIPROP:inputstream.adaptive.license_key=6ff0e040d544ec3f02243865990f0c10:83728b47019abdbb37aa36ed5f2951bd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://linearjitp-playback.astro.com.my/dash-wv/linear/5170/default_primary.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/emmamania90/SPORTS-LOGO/refs/heads/main/Astro%20Arena.png" group-title="SPORTS BACKUP",Astro Arena
+http://tv.cloudcdn.me:80/live.ts?channelId=93729&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/emmamania90/SPORTS-LOGO/refs/heads/main/Astro%20Arena%20Bola%201.png" group-title="SPORTS BACKUP",ASTRO ARENA BOLA
-http://iptv12k.com:35461/live/ahlkz1175/111111/20630.ts
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/emmamania90/SPORTS-LOGO/refs/heads/main/Astro%20Arena%202.png" group-title="SPORTS BACKUP",Astro Arena 2
+http://tv.cloudcdn.me:80/live.ts?channelId=132148&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/emmamania90/SPORTS-LOGO/refs/heads/main/Astro%20Arena%20Bola%202.png" group-title="SPORTS BACKUP",ASTRO ARENA BOLA 2
-http://iptv12k.com:35461/live/ahlkz1175/111111/20628.ts
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/emmamania90/SPORTS-LOGO/refs/heads/main/Astro%20Arena%20Bola%201.png" group-title="SPORTS BACKUP",Astro Arena Bola
+http://tv.cloudcdn.me:80/live.ts?channelId=133062&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/emmamania90/SPORTS-LOGO/refs/heads/main/Astro%20Football.png" group-title="SPORTS BACKUP",ASTRO FOOTBALL
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=79f4028730acca9ab8b00f26158ddb10:91febe843c08c7cc523efd827292e40e
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; MiTV-AXSO0 Build/QTZCS200912.005) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.159 Safari/537.36
-https://linearjitp-playback.astro.com.my/dash-wv/linear/2506/default_ott.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/emmamania90/SPORTS-LOGO/refs/heads/main/Astro%20Arena%20Bola%202.png" group-title="SPORTS BACKUP",Astro Arena Bola 2
+http://tv.cloudcdn.me:80/live.ts?channelId=133063&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/emmamania90/SPORTS-LOGO/refs/heads/main/Astro%20Grandstand.png" group-title="SPORTS BACKUP",ASTRO GRANDSTAND
-http://iptv12k.com:35461/live/ahlkz1175/111111/43914.ts
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/emmamania90/SPORTS-LOGO/refs/heads/main/Astro%20Badminton%201.png" group-title="SPORTS BACKUP",Astro Badminton 1
+http://tv.cloudcdn.me:80/live.ts?channelId=133049&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/emmamania90/SPORTS-LOGO/refs/heads/main/Astro%20Premier%20League%201.png" group-title="SPORTS BACKUP",ASTRO PREMIER LEAGUE
-http://iptv12k.com:35461/live/ahlkz1175/111111/43909.ts
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/emmamania90/SPORTS-LOGO/refs/heads/main/Astro%20Badminton%201.png" group-title="SPORTS BACKUP",Astro Badminton 2
+http://tv.cloudcdn.me:80/live.ts?channelId=133050&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/emmamania90/SPORTS-LOGO/refs/heads/main/Astro%20Premier%20League%202.png" group-title="SPORTS BACKUP",ASTRO PREMIER LEAGUE 2
-http://iptv12k.com:35461/live/ahlkz1175/111111/43915.ts
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/emmamania90/SPORTS-LOGO/refs/heads/main/Astro%20Cricket.png" group-title="SPORTS BACKUP",Astro Cricket
+http://tv.cloudcdn.me:80/live.ts?channelId=128494&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/emmamania90/SPORTS-LOGO/refs/heads/main/Astro%20Football.png" group-title="SPORTS BACKUP",Astro Football
+http://tv.cloudcdn.me:80/live.ts?channelId=93742&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 tvg-logo="" group-title="SPORTS BACKUP",Astro Global Trekker
+http://tv.cloudcdn.me:80/live.ts?channelId=133053&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 tvg-logo="" group-title="SPORTS BACKUP",Astro Golf
+http://tv.cloudcdn.me:80/live.ts?channelId=133089&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/emmamania90/SPORTS-LOGO/refs/heads/main/Astro%20Grandstand.png"
+group-title="SPORTS BACKUP",Astro Grandstand
+http://tv.cloudcdn.me:80/live.ts?channelId=93741&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/emmamania90/SPORTS-LOGO/refs/heads/main/Astro%20Premier%20League%201.png" group-title="SPORTS BACKUP",Astro Premier League 1
+http://tv.cloudcdn.me:80/live.ts?channelId=93739&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/emmamania90/SPORTS-LOGO/refs/heads/main/Astro%20Premier%20League%202.png" group-title="SPORTS BACKUP",Astro Premier League 2
+http://tv.cloudcdn.me:80/live.ts?channelId=93739&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/emmamania90/SPORTS-LOGO/refs/heads/main/Astro%20Premier%20League%203.webp" group-title="SPORTS BACKUP",Astro Premier League 3
+http://tv.cloudcdn.me:80/live.ts?channelId=93740&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+
+
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/emmamania90/SPORTS-LOGO/refs/heads/main/Astro%20Sports%20Plus.png" group-title="SPORTS BACKUP",ASTRO SPORTS PLUS
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -1891,121 +1906,243 @@ https://jmp2.uk/stvp-US700005ID
 
 
 
-################################################################# SPORTS ASTRO #################################################################
-
-#EXTINF:-1 group-logo="https://upload.wikimedia.org/wikipedia/commons/f/fc/Emmamania.png"
-
-#EXTINF:-1 tvg-logo="https://linear-poster.astro.com.my/prod/logo/beINSPORT1.png" group-title="SPORTS ASTRO", BEINSPORTS 1
-http://pixtv.org/live/Test22/JmSSHFpNSX/1052432.ts
-
-#EXTINF:-1 tvg-logo="http://linear-poster.astro.com.my/prod/logo/beIN_SPORTS3_V2.png" group-title="SPORTS ASTRO", BEINSPORTS 3
-http://pixtv.org/live/Test22/JmSSHFpNSX/1052426.ts
-
-#EXTINF:-1 tvg-logo="http://linear-poster.astro.com.my/prod/logo/beIN_SPORTS3_V2.png" group-title="SPORTS ASTRO", BEINSPORTS 3 HD
-http://pixtv.org/live/Test22/JmSSHFpNSX/1052430.ts
-
-#EXTINF:-1 tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroArena_2024.png" group-title="SPORTS ASTRO", ASTRO ARENA
-http://pixtv.org/live/Test22/JmSSHFpNSX/1052376.ts
-
-#EXTINF:-1 tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroArenaBola_2024.png" group-title="SPORTS ASTRO", ARENA BOLA
-http://tv.cloudcdn.me/live.ts?channelId=133062&uid=10223&deviceSn=84F4AB37DF6E6&deviceMac=00:1A:79:07:07:43
-
-
-#EXTINF:-1 tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroArenaBola2_2024.png" group-title="SPORTS ASTRO", ARENA BOLA 2
-http://tv.cloudcdn.me/live.ts?channelId=133063&uid=10223&deviceSn=84F4AB37DF6E6&deviceMac=00:1A:79:07:07:43
-
-#EXTINF:-1 tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroSportsPlus_2024.png" group-title="SPORTS ASTRO", ASTRO SPORT PLUS 
-http://pixtv.org/live/Test22/JmSSHFpNSX/955665.ts
-
-#EXTINF:-1 tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroSportsPlus_2024.png" group-title="SPORTS ASTRO", ASTRO SPORT PLUS Feed 2
-http://pixtv.org/live/Test22/JmSSHFpNSX/1170925.ts
-
-#EXTINF:-1 tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroSportsPlus_2024.png" group-title="SPORTS ASTRO", ASTRO SPORTS PLUS Feed 3
-http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1410919.ts
-
-
-#EXTINF:-1 tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroStadium.png" group-title="SPORTS ASTRO", ASTRO STADIUM
-http://pixtv.org/live/Test22/JmSSHFpNSX/1052374.ts
-
-#EXTINF:-1 tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroStadium.png" group-title="SPORTS ASTRO", ASTRO STADIUM Feed 2
-http://tv.cloudcdn.me/live.ts?channelId=132148&uid=10223&deviceSn=84F4AB37DF6E6&deviceMac=00:1A:79:07:07:43
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/z7Qjj4R/ASTROTV-shareext-Group.png" group-title="SPORTS ASTRO", Astro GRANDSTAND
-https://smart.pendy.dpdns.org/Smart.php?id=Assp3%3AMTIwLjIwMy4xNzAuMTM%3D0%3AMTIwLjIwMy4xNzAuMTM%3D
-
-#EXTINF:-1 tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroFootball_2024.png" group-title="SPORTS ASTRO", ASTRO FOOTBALL
-http://pixtv.org/live/Test22/JmSSHFpNSX/1170917.ts
-
-
-#EXTINF:-1 tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroFootball_2024.png" group-title="SPORTS ASTRO", ASTRO FOOTBALL Feed 2
-http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1410917.ts
-
-#EXTINF:-1 tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroFootball_2024.png" group-title="SPORTS ASTRO", ASTRO FOOTBALL Feed 3
-http://aflaxtv.xyz:8080/live/F33848/cbd9779b/157558.ts
-
-#EXTINF:-1 tvg-logo="https://linear-poster.astro.com.my/prod/logo/SPOTV.png" group-title="SPORTS ASTRO", ASTRO SPOTV 
-http://pixtv.org/live/Test22/JmSSHFpNSX/1052592.ts
-
-#EXTINF:-1 tvg-logo="https://linear-poster.astro.com.my/prod/logo/SPOTV2.png" group-title="SPORTS ASTRO", ASTRO SPOTV 2 
-http://pixtv.org/live/Test22/JmSSHFpNSX/957732.ts
-
-#EXTINF:-1 tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroArena_2024.png" group-title="SPORTS ASTRO", ASTRO ARENA
-http://tv.cloudcdn.me/live.ts?channelId=93729&uid=10223&deviceSn=84F4AB37DF6E6&deviceMac=00:1A:79:07:07:43
-
-#EXTINF:-1 tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroArena_2024.png" group-title="SPORTS ASTRO", ASTRO ARENA Feed 2
-http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1410915.ts
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/Astro%20Arena%202.png" group-title="SPORTS ASTRO", ASTRO ARENA 2 
-http://tv.cloudcdn.me/live.ts?channelId=93730&uid=10223&deviceSn=84F4AB37DF6E6&deviceMac=00:1A:79:07:07:43
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/Astro%20Arena%202.png" group-title="SPORTS ASTRO", ASTRO ARENA 2 Feed 2
-http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1410916.ts
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8f/Astro_Premier_League_1_%282024%29.png" group-title="SPORTS ASTRO", ASTRO PREMIER LEAGUE 1 HD
-http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1470698.ts
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8f/Astro_Premier_League_1_%282024%29.png" group-title="SPORTS ASTRO", ASTRO PREMIER LEAGUE 2 HD
-http://tv.cloudcdn.me/live.ts?channelId=93740&uid=10223&deviceSn=84F4AB37DF6E6&deviceMac=00:1A:79:07:07:43
-
-#EXTINF:-1 tvg-logo="" group-title="SPORTS ASTRO", ASTRO PREMIER LEAGUE 3 HD
-http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1470700.ts
-
-#EXTINF:-1 tvg-logo="" group-title="SPORTS ASTRO", ASTRO PREMIER LEAGUE 4 HD
-http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1470701.ts
-
-#EXTINF:-1 tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroBadminton_2024.png" group-title="SPORTS ASTRO", ASTRO BADMINTON
-http://tv.cloudcdn.me/live.ts?channelId=133049&uid=10223&deviceSn=84F4AB37DF6E6&deviceMac=00:1A:79:07:07:43
-
-#EXTINF:-1 tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroBadminton2_2024.png" group-title="SPORTS ASTRO", ASTRO BADMINTON 2
-http://tv.cloudcdn.me/live.ts?channelId=133050&uid=10223&deviceSn=84F4AB37DF6E6&deviceMac=00:1A:79:07:07:43
-
-
-#EXTINF:-1 tvg-logo="https://linear-poster.astro.com.my/prod/logo/SPOTV.png" group-title="SPORTS ASTRO", SPOTV
-http://tv.cloudcdn.me/live.ts?channelId=133045&uid=10223&deviceSn=84F4AB37DF6E6&deviceMac=00:1A:79:07:07:43
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/z7Qjj4R/ASTROTV-shareext-Group.png" group-title="SPORTS ASTRO", SUKAN RTM
-http://tv.cloudcdn.me/live.ts?channelId=107253&uid=10223&deviceSn=84F4AB37DF6E6&deviceMac=00:1A:79:07:07:43
-
-#EXTINF:-1 tvg-logo="https://linear-poster.astro.com.my/prod/logo/beINSPORT1.png" group-title="SPORTS ASTRO", BEINSPORTS 1
-http://tv.cloudcdn.me/live.ts?channelId=93748&uid=10223&deviceSn=84F4AB37DF6E6&deviceMac=00:1A:79:07:07:43
-
-#EXTINF:-1 tvg-logo="http://linear-poster.astro.com.my/prod/logo/beINSPORTS2.png" group-title="SPORTS ASTRO", BEINSPORTS 2
-http://tv.cloudcdn.me/live.ts?channelId=133114&uid=10223&deviceSn=84F4AB37DF6E6&deviceMac=00:1A:79:07:07:43
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/z7Qjj4R/ASTROTV-shareext-Group.png" group-title="SPORTS ASTRO", ASTRO CRICKET
-http://tv.cloudcdn.me/live.ts?channelId=128494&uid=10223&deviceSn=84F4AB37DF6E6&deviceMac=00:1A:79:07:07:43
+################################################################# SPORTS WORLWIDE #################################################################
+#EXTINF:-1 group-logo="https://upload.wikimedia.org/wikipedia/commons/f/fc/Emmamania.png""
 
 
 
-#EXTINF:-1 tvg-id="Vasantham" tvg-name="oktolidays" tvg-logo="" group-title="SPORTS ASTRO",meWATCH 1
-https://tglmp04.akamaized.net/out/v1/898b1cbac7c747e3b1f3deb460e9b67e/manifest.mpd
 
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=60dc08aae52f4c0b806a8e43f24a12c8:30d5b579966d822b215ec51a91d8a271
-#EXTINF:-1 tvg-id="Vasantham" tvg-name="oktolidays" tvg-logo="https://i.imgur.com/LIjBhc9.png" group-title="SPORTS ASTRO",meWATCH 2
-https://tglmp02.akamaized.net/out/v1/3170252e3fb0453085f2f4b0f8401a6b/manifest.mpd
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Now Sports 1
+http://tv.cloudcdn.me:80/live.ts?channelId=129128&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Now Sports 2
+http://tv.cloudcdn.me:80/live.ts?channelId=129129&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Now Sports 3
+http://tv.cloudcdn.me:80/live.ts?channelId=129130&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Now Sports 4
+http://tv.cloudcdn.me:80/live.ts?channelId=129131&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Now Sports 5
+http://tv.cloudcdn.me:80/live.ts?channelId=129132&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Now Sports 6
+http://tv.cloudcdn.me:80/live.ts?channelId=129133&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Now Sports 7
+http://tv.cloudcdn.me:80/live.ts?channelId=129134&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Now Sports 4K
+http://tv.cloudcdn.me:80/live.ts?channelId=132134&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Now Sports League
+http://tv.cloudcdn.me:80/live.ts?channelId=129140&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Now Sports Premier 1
+http://tv.cloudcdn.me:80/live.ts?channelId=129136&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Now Sports Premier 2
+http://tv.cloudcdn.me:80/live.ts?channelId=129137&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Now Sports Premier 4
+http://tv.cloudcdn.me:80/live.ts?channelId=129138&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Now Sports Premier 5
+http://tv.cloudcdn.me:80/live.ts?channelId=129139&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Now Sports Premier 6
+http://tv.cloudcdn.me:80/live.ts?channelId=132133&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Bein Sports 1
+http://tv.cloudcdn.me:80/live.ts?channelId=93748&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Bein Sports 2
+http://tv.cloudcdn.me:80/live.ts?channelId=133114&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Bein Sports 3
+http://tv.cloudcdn.me:80/live.ts?channelId=133115&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Bein Sports 4
+http://tv.cloudcdn.me:80/live.ts?channelId=133116&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Bein Sports 5
+http://tv.cloudcdn.me:80/live.ts?channelId=133117&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Bein Sports EN 1
+http://tv.cloudcdn.me:80/live.ts?channelId=102481&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Bein Sports FR 1
+http://tv.cloudcdn.me:80/live.ts?channelId=125089&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Bein Sports FR 2
+http://tv.cloudcdn.me:80/live.ts?channelId=125090&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Bein Sports FR 3
+http://tv.cloudcdn.me:80/live.ts?channelId=125091&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Bein Sports TR 1
+http://tv.cloudcdn.me:80/live.ts?channelId=132179&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Bein Sports TR 2
+http://tv.cloudcdn.me:80/live.ts?channelId=132175&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Bein Sports TR 3
+http://tv.cloudcdn.me:80/live.ts?channelId=132176&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Bein Sports TR 4
+http://tv.cloudcdn.me:80/live.ts?channelId=132177&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",DAZN DE 1
+http://tv.cloudcdn.me:80/live.ts?channelId=125424&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",DAZN DE 2
+http://tv.cloudcdn.me:80/live.ts?channelId=125425&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",DAZN EN 1
+http://tv.cloudcdn.me:80/live.ts?channelId=125435&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",DAZN Championship
+http://tv.cloudcdn.me:80/live.ts?channelId=132806&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",ESPN 1
+http://tv.cloudcdn.me:80/live.ts?channelId=128704&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",ESPN 2
+http://tv.cloudcdn.me:80/live.ts?channelId=271&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",ESPN 3
+http://tv.cloudcdn.me:80/live.ts?channelId=132808&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",FS1
+http://tv.cloudcdn.me:80/live.ts?channelId=102480&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",FS2
+http://tv.cloudcdn.me:80/live.ts?channelId=132180&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Hub Premier 1
+http://tv.cloudcdn.me:80/live.ts?channelId=128708&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Now Sports 1
+http://tv.cloudcdn.me:80/live.ts?channelId=129128&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Now Sports 2
+http://tv.cloudcdn.me:80/live.ts?channelId=129129&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Now Sports 3
+http://tv.cloudcdn.me:80/live.ts?channelId=129130&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Now Sports 4
+http://tv.cloudcdn.me:80/live.ts?channelId=129131&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Now Sports 5
+http://tv.cloudcdn.me:80/live.ts?channelId=129132&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Now Sports 6
+http://tv.cloudcdn.me:80/live.ts?channelId=129133&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Now Sports 7
+http://tv.cloudcdn.me:80/live.ts?channelId=129134&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Now Sports 4K
+http://tv.cloudcdn.me:80/live.ts?channelId=132134&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Now Sports League
+http://tv.cloudcdn.me:80/live.ts?channelId=129140&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Now Sports Premier 1
+http://tv.cloudcdn.me:80/live.ts?channelId=129136&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Now Sports Premier 2
+http://tv.cloudcdn.me:80/live.ts?channelId=129137&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Now Sports Premier 4
+http://tv.cloudcdn.me:80/live.ts?channelId=129138&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Now Sports Premier 5
+http://tv.cloudcdn.me:80/live.ts?channelId=129139&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Now Sports Premier 6
+http://tv.cloudcdn.me:80/live.ts?channelId=132133&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Racing TV
+http://tv.cloudcdn.me:80/live.ts?channelId=37315&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Sky Sports Football
+http://tv.cloudcdn.me:80/live.ts?channelId=308&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Sky Sports Main Event
+http://tv.cloudcdn.me:80/live.ts?channelId=284&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Sky Sports News
+http://tv.cloudcdn.me:80/live.ts?channelId=285&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Sky Sports Premier League
+http://tv.cloudcdn.me:80/live.ts?channelId=286&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Sky Sports Racing
+http://tv.cloudcdn.me:80/live.ts?channelId=132131&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Sky Sports Tennis
+http://tv.cloudcdn.me:80/live.ts?channelId=132530&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Sony Sports 1
+http://tv.cloudcdn.me:80/live.ts?channelId=289&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Sony Sports 2
+http://tv.cloudcdn.me:80/live.ts?channelId=290&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Sony Sports 3
+http://tv.cloudcdn.me:80/live.ts?channelId=291&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Sony Sports 4
+http://tv.cloudcdn.me:80/live.ts?channelId=105349&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",Sony Sports 5
+http://tv.cloudcdn.me:80/live.ts?channelId=105350&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",SPOTV 1
+http://tv.cloudcdn.me:80/live.ts?channelId=133045&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",SPOTV 2
+http://tv.cloudcdn.me:80/live.ts?channelId=133046&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",TNT Sports 1
+http://tv.cloudcdn.me:80/live.ts?channelId=267&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",TNT Sports 2
+http://tv.cloudcdn.me:80/live.ts?channelId=268&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",TNT Sports 3
+http://tv.cloudcdn.me:80/live.ts?channelId=269&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",TNT Sports 4
+http://tv.cloudcdn.me:80/live.ts?channelId=269&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",TNT Sports 5
+http://tv.cloudcdn.me:80/live.ts?channelId=78867&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",TSN 1
+http://tv.cloudcdn.me:80/live.ts?channelId=28961&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",TSN 2
+http://tv.cloudcdn.me:80/live.ts?channelId=28962&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",TSN 3
+http://tv.cloudcdn.me:80/live.ts?channelId=28963&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",TSN 4
+http://tv.cloudcdn.me:80/live.ts?channelId=28964&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",TSN 5
+http://tv.cloudcdn.me:80/live.ts?channelId=28965&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORTS WORLWIDE" tvg-logo="",W-Sports
+http://tv.cloudcdn.me:80/live.ts?channelId=133130&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+
+
 
 
 
