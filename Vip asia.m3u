@@ -1,114 +1,151 @@
 
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",KABC
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/live/restream/restream/154553.ts
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",KCBS
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/live/restream/restream/154834.ts
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",KCAL
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/live/restream/restream/154833.ts
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",KTTV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/live/restream/restream/155433.ts
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",KNBC
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/live/restream/restream/156089.ts
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",8TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/restream/restream/34619
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Channel News Asia
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/restream/restream/34782
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Channel 5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/restream/restream/34776
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Channel U
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/restream/restream/34774
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Hub Sport 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/restream/restream/34778
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Hub Sport 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/restream/restream/34777
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",TVB E-News
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/restream/restream/34660
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",TVB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/restream/restream/34560
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",TVB 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/restream/restream/34555
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",TVBJ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/restream/restream/34558
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",ABC Australia
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/restream/restream/34583
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",AFN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/restream/restream/34602
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Astro AEC
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/restream/restream/34556
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",AlJazeera
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/restream/restream/34680
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Animal Planet
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/restream/restream/34589
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",311 Astro AOD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/restream/restream/34651
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",352 Astro AOD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/restream/restream/34564
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",353 Astro AOD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/restream/restream/34775
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",354 Astro AOD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/restream/restream/34566
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Astro Arena
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/restream/restream/34608
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Astro Arena 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/restream/restream/34649
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Astro Aura
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/restream/restream/34628
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Astro Awani
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/restream/restream/34574
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Astro Celestial Movies
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/restream/restream/34557
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Astro Ceria
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/restream/restream/34590
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Astro Citra
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/restream/restream/34538
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Astro Cricket
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/restream/restream/34615
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Astro IQIY
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/restream/restream/34553
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Astro Oasis
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/restream/restream/34543
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Astro One 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/restream/restream/34568
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Astro Rania
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/restream/restream/34627
 
 #EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Astro Ria
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/restream/restream/34617
 
 
