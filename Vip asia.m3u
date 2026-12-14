@@ -1,45 +1,118 @@
-3143VIP ASIA,#genre#
-KABC,http://31.43.191.125:8080/live/restream/restream/154553.ts
-KCBS,http://31.43.191.125:8080/live/restream/restream/154834.ts
-KCAL,http://31.43.191.125:8080/live/restream/restream/154833.ts
-KTTV,http://31.43.191.125:8080/live/restream/restream/155433.ts
-KNBC,http://31.43.191.125:8080/live/restream/restream/156089.ts
-8 TV,http://31.43.191.125:8080/restream/restream/34619
-CHANNEL NEWS ASIA,http://31.43.191.125:8080/restream/restream/34782
-CHANNEL 5,http://31.43.191.125:8080/restream/restream/34776
-CHANNEL 8,http://31.43.191.125:8080/restream/restream/34775
-CHANNEL U,http://31.43.191.125:8080/restream/restream/34774
-HUB SPORT 1,http://31.43.191.125:8080/restream/restream/34778
-HUB SPORT 2,http://31.43.191.125:8080/restream/restream/34777
-凤凰资讯,http://31.43.191.125:8080/restream/restream/34641
-凤凰中文,http://31.43.191.125:8080/restream/restream/34629
-TVB E-NEWS,http://31.43.191.125:8080/restream/restream/34660
-TVB 星河,http://31.43.191.125:8080/restream/restream/34560
-TVB 经典台,http://31.43.191.125:8080/restream/restream/34555
-TVBJ,http://31.43.191.125:8080/restream/restream/34558
-ABC AUSTRALIA,http://31.43.191.125:8080/restream/restream/34583
-AFN,http://31.43.191.125:8080/restream/restream/34602
-ALJAZEERA,http://31.43.191.125:8080/restream/restream/34680
-ANIMAL PLANET,http://31.43.191.125:8080/restream/restream/34589
-ASTRO AEC,http://31.43.191.125:8080/restream/restream/34556
-ASTRO AOD 311,http://31.43.191.125:8080/restream/restream/34651
-ASTRO AOD 352,http://31.43.191.125:8080/restream/restream/34564
-ASTRO AOD 353,http://31.43.191.125:8080/restream/restream/34565
-ASTRO AOD 354,http://31.43.191.125:8080/restream/restream/34566
-ASTRO ARENA,http://31.43.191.125:8080/restream/restream/34608
-ASTRO ARENA 2,http://31.43.191.125:8080/restream/restream/34649
-ASTRO AURA,http://31.43.191.125:8080/restream/restream/34628
-ASTRO AWANI,http://31.43.191.125:8080/restream/restream/34574
-ASTRO CELESTIAL MOVIES,http://31.43.191.125:8080/restream/restream/34557
-ASTRO CERIA,http://31.43.191.125:8080/restream/restream/34590
-ASTRO CITRA,http://31.43.191.125:8080/restream/restream/34538
-ASTRO CRICKET,http://31.43.191.125:8080/restream/restream/34615
-ASTRO IQIYI,http://31.43.191.125:8080/restream/restream/34553
-ASTRO OASIS,http://31.43.191.125:8080/restream/restream/34543
-ASTRO ONE,http://31.43.191.125:8080/restream/restream/34568
-ASTRO PRIMA,http://31.43.191.125:8080/restream/restream/34542
-ASTRO RANIA,http://31.43.191.125:8080/restream/restream/34627
-ASTRO RIA,http://31.43.191.125:8080/restream/restream/34617
+
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",KABC
+http://31.43.191.125:8080/live/restream/restream/154553.ts
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",KCBS
+http://31.43.191.125:8080/live/restream/restream/154834.ts
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",KCAL
+http://31.43.191.125:8080/live/restream/restream/154833.ts
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",KTTV
+http://31.43.191.125:8080/live/restream/restream/155433.ts
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",KNBC
+http://31.43.191.125:8080/live/restream/restream/156089.ts
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",8TV
+http://31.43.191.125:8080/restream/restream/34619
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Channel News Asia
+http://31.43.191.125:8080/restream/restream/34782
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Channel 5
+http://31.43.191.125:8080/restream/restream/34776
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Channel U
+http://31.43.191.125:8080/restream/restream/34774
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Hub Sport 1
+http://31.43.191.125:8080/restream/restream/34778
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Hub Sport 2
+http://31.43.191.125:8080/restream/restream/34777
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",TVB E-News
+http://31.43.191.125:8080/restream/restream/34660
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",TVB
+http://31.43.191.125:8080/restream/restream/34560
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",TVB 2
+http://31.43.191.125:8080/restream/restream/34555
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",TVBJ
+http://31.43.191.125:8080/restream/restream/34558
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",ABC Australia
+http://31.43.191.125:8080/restream/restream/34583
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",AFN
+http://31.43.191.125:8080/restream/restream/34602
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Astro AEC
+http://31.43.191.125:8080/restream/restream/34556
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",AlJazeera
+http://31.43.191.125:8080/restream/restream/34680
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Animal Planet
+http://31.43.191.125:8080/restream/restream/34589
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",311 Astro AOD
+http://31.43.191.125:8080/restream/restream/34651
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",352 Astro AOD
+http://31.43.191.125:8080/restream/restream/34564
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",353 Astro AOD
+http://31.43.191.125:8080/restream/restream/34775
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",354 Astro AOD
+http://31.43.191.125:8080/restream/restream/34566
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Astro Arena
+http://31.43.191.125:8080/restream/restream/34608
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Astro Arena 2
+http://31.43.191.125:8080/restream/restream/34649
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Astro Aura
+http://31.43.191.125:8080/restream/restream/34628
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Astro Awani
+http://31.43.191.125:8080/restream/restream/34574
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Astro Celestial Movies
+http://31.43.191.125:8080/restream/restream/34557
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Astro Ceria
+http://31.43.191.125:8080/restream/restream/34590
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Astro Citra
+http://31.43.191.125:8080/restream/restream/34538
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Astro Cricket
+http://31.43.191.125:8080/restream/restream/34615
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Astro IQIY
+http://31.43.191.125:8080/restream/restream/34553
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Astro Oasis
+http://31.43.191.125:8080/restream/restream/34543
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Astro One 
+http://31.43.191.125:8080/restream/restream/34568
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Astro Rania
+http://31.43.191.125:8080/restream/restream/34627
+
+#EXTINF:-1 group-title="VIP ASIA" tvg-logo="",Astro Ria
+http://31.43.191.125:8080/restream/restream/34617
+
+
+
 ASTRO RUGBY PASS TV,http://31.43.191.125:8080/restream/restream/34614
 ASTRO SUPERSPORT 1,http://31.43.191.125:8080/restream/restream/34535
 ASTRO SUPERSPORT 2,http://31.43.191.125:8080/restream/restream/34534
